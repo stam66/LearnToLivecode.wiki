@@ -26,18 +26,17 @@ or use the links, where provided, below:
 - [MyWebsite ](file:///Users/stam/Downloads/livecode-2/index.html) - easy steps to building games and apps  *** RECOMMENDED ***
 - [GameDeveloper ](http://livecodegamedeveloper.com/) - more advanced lessons and code segments 
 - [DropTools ](http://droptools.sonsothunder.com/all.irev) • [Ques/Ans](http://livecodesupersite.com/tutorials.html)  
-- BYU - [Lessons](http://livecode.byu.edu/indexgeneric.php)  *** RECOMMENDED ***   - [Course Materials](http://livecode.byu.edu/indexgeneric.php) - [Scripting Examples](http://livecode.byu.edu/transcript/LectureExamples.php#variables) - 
+- BYU - [Lessons](http://livecode.byu.edu/indexgeneric.php)  *** RECOMMENDED ***   - [Course Materials](http://livecode.byu.edu/indexgeneric.php) - [Scripting Examples](http://livecode.byu.edu/transcript/LectureExamples.php#variables)
 
 ### Installing LiveCode
 - Installing - [Download](http://livecode.com/download/) - the community edition is free, use stable versions - V6 and v7 are good starters, v8 is newest but more complicated
 
-## Problems - getting answers to questions
+## Problems - getting answers to questions
 - [Forums](http://forums.livecode.com/) - This is a good place to ask questions when you are stuck. Post a question and you will get answers and suggestions to help you. It is also a good place to browse when you have free time. You will get ideas, learn new tricks and learn a lot just by reading the answers to other people's questions. *** RECOMMENDED ***
 
 - [StackOverFlow](https://stackoverflow.com/questions/tagged/livecode) - good place to ask technical questions and see other answers  *** RECOMMENDED ***
 
 - [On-Rev ](http://www.on-rev.com/)- online and LiveCode server info
- 
 
 ## Code Examples and Samples - see code others have written
 Another good source for learning are other games (especially when the include their code):
@@ -52,8 +51,7 @@ Another good source for learning are other games (especially when the include th
 
 - [LiveCode Share](http://livecodeshare.runrev.com/) - LiveCode's portal (or click on "User Samples in LiveCode)
 
-
-## Graphic/Game Resources - free resources and where to find them
+## Graphic/Game Resources - free resources and where to find the
 Avoid copyright issues by using free and allowable graphics and sounds. Or make your own !!
 - [Game Resources](Game-Resources): free clip art, game art, music, Sound effects, do-it-yourself software
          
@@ -64,8 +62,9 @@ Add more capabilities or specialized ones to your LiveCode
 ## Ideas for you to do or to use in your own games
 Need ideas for your own games? Look at these screenshots to see the variety and diversity of games students have come up with
 Screenshots - see creative ideas for 
-- [mazes](file:///Users/stam/Downloads/livecode-2/home/sample-mazes/index.html) 
+- [mazes](Sample-mazes) 
 - [edu. games](Samples-edu-games) 
-- [action games](AC)  
+- [action games](AC)
 
-## [Additional Tools and Add-ons](Tools)  - Add more capabilities, utilities and useful palettes to your LiveCode
+## [Additional Tools and Add-ons](Tools)
+Add more capabilities, utilities and useful palettes to your LiveCode
