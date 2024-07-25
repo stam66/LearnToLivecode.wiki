@@ -2,9 +2,7 @@
 
 See how easy it is to learn to program with an interactive, graphical user interface and a more English-like language. You still have to write code (like Python, C++ or Java) but can be more creative, and productive. You can create useful programs, games and even apps while learning the underlying computer concepts, commands and logic.
 
-## Why Learn to Program?:  
-For [Students](For-Students) - for [Teachers](For-Teachers) - for [Everyone](For-Everyone)
-
+## Why Learn to Program? For [Students](For-Students) - for [Teachers](For-Teachers) - for [Everyone](For-Everyone)
 This website will help you get started with LiveCode and writing your game or app.You will also learn to write some really cool programs. It is for you to get started learning to program. It is designed for you to learn by doing. So get your hands dirty and do all the examples yourself. You will quickly feel at home with writing computer programs and understanding how it works.   Soon you will be designing your own games and programs to put on your computers, tablets and smartphones.  You will be amazed at what you can accomplish. 
 
 Thank you for using this website, enjoy...  
