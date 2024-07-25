@@ -2,7 +2,7 @@
 
 Give your students games and apps to run on their cellphones, tablets and home computers to reinforce what you are teaching in the classroom. Add in your class content and make it fun and challenging and give them practice with your material.
 
-_**Make learning fun for them in the digital world that they grew up in and feel comfortable with. **_  
+_**Make learning fun for them in the digital world that they grew up in and feel comfortable with.**_  
 
 They can practice problems, reinforce concepts and review classwork anywhere and anytime on their own devices, at home, on the bus, in the car, between classes and in their free time. Use their proclivity for games and apps to help them learn your subject matter.  
 
