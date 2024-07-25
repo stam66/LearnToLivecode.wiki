@@ -12,7 +12,7 @@ _p.s. If you have any suggestions, changes or ideas, email me at cypruszko at ho
 ## Background - about, info. and student examples:  
 - About - what it is like, what you can do with it: [LiveCode, What is it?](What-is-LiveCode)  *** RECOMMENDED ***  
 - LiveCode? - why it is a better language choice than Python/Java: [Why LiveCode?](Why-LiveCode) *** RECOMMENDED ***  
-- LiveCode for C, C++ and Java Developers: - [Developers](Developers-Guide) 
+- LiveCode for C, C++ and Java Developers: - [Developers](https://livecode.com/resources/guide/) 
 - LiveCode Sited [LiveCode.com](https://livecode.com/) 
 - Resources (Lessons, Scripts, Tutorials, ...) found at: [Resources](Examples) and [LiveCode](https://livecode.com/resources/) *** BOTH RECOMMENDED ***
 - Examples of Programs (some with code) can be found at:  [Games/Utils](Student-Games),  [Programs](Programs),  [Apps](Apps), [Cards](Simple-Apps), and lesser ones at [Educational Games](https://docs.google.com/a/pgcps.org/viewer?a=v&pid=sites&srcid=cGdjcHMub3JnfGxpdmVjb2RlfGd4OmZjMDk5ZThjZTk3NDk3MA), [Edu Games 2](file:///Users/stam/Downloads/livecode-2/home/educational-games/index.html), [Mazes](https://docs.google.com/a/pgcps.org/viewer?a=v&pid=sites&srcid=cGdjcHMub3JnfGxpdmVjb2RlfGd4OjZlZWUzNjEyOWNmMmZmNDA), 
